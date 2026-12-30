@@ -1,0 +1,1 @@
+Upload both files to the same Netlify site. Employee page: / ; management page: /management.html. Browser-local storage is shared only on the same domain and browser. Different devices require a shared database. Management page is not access-controlled.
